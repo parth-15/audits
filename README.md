@@ -30,12 +30,12 @@ I audit EVM protocols and compete as **cryptomoon**. I’ve reviewed lending mar
 | BattleFly OTC | Oak Security | OTC contracts | Private |
 | RiftLend V1 | RiftLend | V1 lending contracts | Private |
 | Uniswap v4 Lending Hook | — | Light audit and remediation review | Private |
-| Unvest | Sub7 Security (SecHub) | Smart contracts | [Report](https://drive.google.com/file/d/1ni0kxTXLxOUpfRmCzfYnCNYI1wa7B8ob/view) |
-| holoride | Sub7 Security (SecHub) | DeFi contracts | [Report](https://drive.google.com/file/d/1Iv00pDDR8WgWDvPcKxRBChzUUyXimYkx/view) |
+| Unvest | Sub7 Security (SecHub) | Smart contracts | Private |
+| holoride | Sub7 Security (SecHub) | DeFi contracts | Private |
 | OpenSea SeaDrop | Spearbit | NFT drops | [Report (PDF)](https://github.com/spearbit/portfolio/blob/master/pdfs/Seadrop-Spearbit-Security-Review.pdf) |
 | Llama | Spearbit | Governance | [Report (PDF)](https://github.com/spearbit/portfolio/blob/master/pdfs/Llama-Spearbit-Security-Review.pdf) |
 | BattleFly Deposit Locker | Oak Security | Deposit locker | Private |
 | GreaseMonkeyGames NFT | Oak Security | NFT contracts | Private |
 | GreaseMonkeyGames Reward Dispenser | Oak Security | Reward distribution | Private |
-| Parcel Payroll | Parcel | Payroll contracts | [Review](https://hackmd.io/@parth-15/r16uKteCs) |
-| VHS | — | Security review | [Review](https://hackmd.io/jBiXw8YHRgyKbwHQa7ghXw) |
+| Parcel Payroll | Parcel | Payroll contracts | Private |
+| VHS | — | Security review | Private |
