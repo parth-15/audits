@@ -9,7 +9,7 @@ I audit EVM protocols and compete as **cryptomoon**. I’ve reviewed lending mar
 
 | Competition | Platform | Date | Placement | Findings |
 | --- | --- | --- | --- | --- |
-| [Symbiotic Core](https://cantina.xyz/code/8bab566e-a6d4-4c1b-9f28-71a94bfd1da2) | Cantina | Sep 2024 | 6th | 3 medium |
+| [Symbiotic Core](https://cantina.xyz/code/8bab566e-a6d4-4c1b-9f28-71a94bfd1da2) | Cantina | Sep 2024 | 6th of 416 | 3 medium |
 | [Zaros Part 1](https://codehawks.cyfrin.io/c/2024-07-zaros) | CodeHawks | Jul 2024 | 9th of 146 | 5 high, 3 medium, 7 low |
 | [TempleGold](https://codehawks.cyfrin.io/c/2024-07-templegold) | CodeHawks | Jul 2024 | 9th of 93 | 2 medium, 3 low |
 | [Tadle](https://codehawks.cyfrin.io/c/2024-08-tadle) | CodeHawks | Aug 2024 | 19th | 8 high, 1 medium, 2 low |
