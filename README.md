@@ -8,7 +8,7 @@ I write and audit EVM protocols. I have worked as a Senior Smart Contract Engine
 ### Selected competitive audits
 
 | Competition | Platform  | Placement | Findings |
-| --- | --- | --- | --- | --- |
+| --- | --- | ---  | --- |
 | [Symbiotic Core](https://cantina.xyz/code/8bab566e-a6d4-4c1b-9f28-71a94bfd1da2) | Cantina | 6th of 416 | 3 medium |
 | [Zaros Part 1](https://codehawks.cyfrin.io/c/2024-07-zaros) | CodeHawks  | 9th of 146 | 5 high, 3 medium, 7 low |
 | [TempleGold](https://codehawks.cyfrin.io/c/2024-07-templegold) | CodeHawks | 9th of 93 | 2 medium, 3 low |
