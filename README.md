@@ -39,7 +39,7 @@ I write and audit EVM protocols. I have worked as a Senior Smart Contract Engine
 ### Alto · Senior Smart Contract Engineer
 
 - Led development of mint and borrow markets, the peg stability module, vaults and market oracles, now live on mainnet. Also developed Staked DUSD (sDUSD) contracts for Alto's DUSD ecosystem, with over $2.5 million in collateral backing. [GitHub](https://github.com/altomoney/v1)
-- Contracts passed [audits](https://github.com/altomoney/security-review-engagements) with no critical findings. No critical- or high-severity vulnerabilities have been reported through Alto's bug bounty program.
+- Contracts passed [audits](https://github.com/altomoney/security-review-engagements) with no critical findings. No critical or high-severity vulnerabilities have been reported through Alto's bug bounty program.
 - Contributed backend scripts for interest calculations and governance vote calculations. [GitHub](https://github.com/altomoney/)
 
 ### Yieldnest · Senior Smart Contract Engineer
