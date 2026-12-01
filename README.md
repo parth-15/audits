@@ -15,7 +15,6 @@ I audit EVM protocols and compete as **cryptomoon**. I’ve reviewed lending mar
 | [Tadle](https://codehawks.cyfrin.io/c/2024-08-tadle) | CodeHawks | Aug 2024 | 19th | 8 high, 1 medium, 2 low |
 | [TraitForge](https://code4rena.com/audits/2024-07-traitforge) | Code4rena | Jul 2024 | 29th | 3 high, 5 medium |
 
-[Contest results and findings on Sherlock](https://audits.sherlock.xyz/watson/cryptomoon)
 
 ## Private audits and client reviews
 
