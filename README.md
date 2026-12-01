@@ -1,6 +1,6 @@
 # Parth Patel · Smart contract security portfolio
 
-I audit EVM protocols and compete as **cryptomoon**. I have also worked with security firms like Spearbit, Oak Security, Sub7 Security, Auditone.
+I write and audit EVM protocols. I have worked as a Senior Smart Contract Engineer at protocols like Aave, Yieldnest and Alto. I have also worked with security firms like Spearbit, Oak Security, Sub7 Security, Auditone as a consultant. 
 
 [Email](mailto:parth4321patel@gmail.com) · [Twitter](https://x.com/0xparthdev) · [Contest profile](https://audits.sherlock.xyz/watson/cryptomoon) · [Engineering experience](https://github.com/parth-15)
 
@@ -33,3 +33,26 @@ I audit EVM protocols and compete as **cryptomoon**. I have also worked with sec
 | GreaseMonkeyGames Reward Dispenser | Oak Security | Reward distribution | Private |
 | Parcel Payroll | Parcel | Payroll contracts | Private |
 | VHS | Private client | Security review | Private |
+
+## Engineering experience
+
+### Alto · Senior Smart Contract Engineer
+
+- Led development of mint and borrow markets, the peg stability module, vaults and market oracles, now live on mainnet. Also developed Staked DUSD (sDUSD) contracts for Alto's DUSD ecosystem, with over $2.5 million in collateral backing. [GitHub](https://github.com/altomoney/v1)
+- Contracts passed [audits](https://github.com/altomoney/security-review-engagements) with no critical findings. No critical- or high-severity vulnerabilities have been reported through Alto's bug bounty program.
+- Contributed backend scripts for interest calculations and governance vote calculations. [GitHub](https://github.com/altomoney/)
+
+### Yieldnest · Senior Smart Contract Engineer
+
+- Led development of [ynETH](https://github.com/yieldnest/yieldnest-eigenlayer-lrt/blob/main/src/ynETH.sol) and [ynLSDe](https://github.com/yieldnest/yieldnest-eigenlayer-lrt/tree/main/src/ynEIGEN) from design through mainnet launch, supporting $26 million in combined TVL and compatibility with EigenLayer's slashing upgrade. [GitHub](https://github.com/yieldnest/yieldnest-eigenlayer-lrt)
+- Developed [ClisBnbStrategy](https://github.com/yieldnest/yieldnest-clisBNB-strategy) for a BNB vault with $15 million in TVL.
+- Together, ynETH and ClisBnbStrategy reached $30 million in cumulative TVL.
+
+### Aave · Smart Contract Engineer (Contractor)
+
+- Developed collateral-swap, repay-swap and withdraw-swap adapters integrating ParaSwap, collectively processing over $10 billion in cumulative transaction volume. [GitHub](https://github.com/aave/aave-debt-swap)
+
+### Amazon · Software Development Engineer
+
+- Architected Automated Defect Identifier services for the Competitive Monitoring Team (CMT), integrating mapping, pricing and web-crawling pipelines. Increased North American product root cause analysis coverage from 26% to 95% across target catalogs.
+- Expanded services across European and Far East marketplaces, completing a 12 TB initial backfill and automating 3 TB of daily ingestion. Improved regional root cause analysis efficiency from 23% to 87%.
