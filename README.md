@@ -7,13 +7,13 @@ I write and audit EVM protocols. I have worked as a Senior Smart Contract Engine
 
 ### Selected competitive audits
 
-| Competition | Platform | Date | Placement | Findings |
+| Competition | Platform  | Placement | Findings |
 | --- | --- | --- | --- | --- |
-| [Symbiotic Core](https://cantina.xyz/code/8bab566e-a6d4-4c1b-9f28-71a94bfd1da2) | Cantina | Sep 2024 | 6th of 416 | 3 medium |
-| [Zaros Part 1](https://codehawks.cyfrin.io/c/2024-07-zaros) | CodeHawks | Jul 2024 | 9th of 146 | 5 high, 3 medium, 7 low |
-| [TempleGold](https://codehawks.cyfrin.io/c/2024-07-templegold) | CodeHawks | Jul 2024 | 9th of 93 | 2 medium, 3 low |
-| [Tadle](https://codehawks.cyfrin.io/c/2024-08-tadle) | CodeHawks | Aug 2024 | 19th | 8 high, 1 medium, 2 low |
-| [TraitForge](https://code4rena.com/audits/2024-07-traitforge) | Code4rena | Jul 2024 | 29th | 3 high, 5 medium |
+| [Symbiotic Core](https://cantina.xyz/code/8bab566e-a6d4-4c1b-9f28-71a94bfd1da2) | Cantina | 6th of 416 | 3 medium |
+| [Zaros Part 1](https://codehawks.cyfrin.io/c/2024-07-zaros) | CodeHawks  | 9th of 146 | 5 high, 3 medium, 7 low |
+| [TempleGold](https://codehawks.cyfrin.io/c/2024-07-templegold) | CodeHawks | 9th of 93 | 2 medium, 3 low |
+| [Tadle](https://codehawks.cyfrin.io/c/2024-08-tadle) | CodeHawks  | 19th | 8 high, 1 medium, 2 low |
+| [TraitForge](https://code4rena.com/audits/2024-07-traitforge) | Code4rena  | 29th | 3 high, 5 medium |
 
 
 ## Private audits and client reviews
