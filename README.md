@@ -4,11 +4,6 @@ I audit EVM protocols and compete as **cryptomoon**. I’ve reviewed lending mar
 
 [Email](mailto:parth4321patel@gmail.com) · [Twitter](https://x.com/0xparthdev) · [Contest profile](https://audits.sherlock.xyz/watson/cryptomoon) · [Engineering experience](https://github.com/parth-15)
 
-## Competition highlights
-
-- **Certora formal verification contest** — Won a **$10,000 prize**.
-- **Zaros** — Placed **1st in judging** and **9th of 146** in the audit competition. [Competition](https://codehawks.cyfrin.io/c/2024-07-zaros) · [Judging result in my audit notes](https://hackmd.io/Rx8EDTyYQYahcgeLhm3x9A)
-- **Symbiotic Core** — Placed **6th** on Cantina with three medium-severity findings. [Competition](https://cantina.xyz/code/8bab566e-a6d4-4c1b-9f28-71a94bfd1da2)
 
 ### Selected competitive audits
 
