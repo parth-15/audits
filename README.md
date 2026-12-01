@@ -23,7 +23,7 @@ I audit EVM protocols and compete as **cryptomoon**. I have also worked with sec
 | Hybrid Custody | Oak Security | Hybrid Custody audit | Private |
 | BattleFly OTC | Oak Security | OTC contracts | Private |
 | RiftLend V1 | RiftLend | V1 lending contracts | Private |
-| Uniswap v4 Lending Hook | — | Light audit and remediation review | Private |
+| Uniswap v4 Lending Hook | Sub7 Security (SecHub) | Light audit and remediation review | Private |
 | Unvest | Sub7 Security (SecHub) | Smart contracts | Private |
 | holoride | Sub7 Security (SecHub) | DeFi contracts | Private |
 | OpenSea SeaDrop | Spearbit | NFT drops | [Report (PDF)](https://github.com/spearbit/portfolio/blob/master/pdfs/Seadrop-Spearbit-Security-Review.pdf) |
@@ -32,4 +32,4 @@ I audit EVM protocols and compete as **cryptomoon**. I have also worked with sec
 | GreaseMonkeyGames NFT | Oak Security | NFT contracts | Private |
 | GreaseMonkeyGames Reward Dispenser | Oak Security | Reward distribution | Private |
 | Parcel Payroll | Parcel | Payroll contracts | Private |
-| VHS | — | Security review | Private |
+| VHS | Private client | Security review | Private |
