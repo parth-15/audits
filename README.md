@@ -1,6 +1,6 @@
 # Parth Patel · Smart contract security portfolio
 
-I audit EVM protocols and compete as **cryptomoon**. I’ve reviewed lending markets, restaking protocols, NFT contracts, and governance systems.
+I audit EVM protocols and compete as **cryptomoon**. I have also worked with security firms like Spearbit, Oak Security, Sub7 Security, Auditone.
 
 [Email](mailto:parth4321patel@gmail.com) · [Twitter](https://x.com/0xparthdev) · [Contest profile](https://audits.sherlock.xyz/watson/cryptomoon) · [Engineering experience](https://github.com/parth-15)
 
